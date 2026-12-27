@@ -1021,7 +1021,7 @@ export default function ApplyPage() {
 
                   {/* City / Residence Address */}
                   <div>
-                    <label className={labelClass}>العنوان <span className="text-rose-500">*</span></label>
+                    <label className={labelClass}>مكان الإقامة / المدينة أو المحافظة <span className="text-rose-500">*</span></label>
                     <div className={getContainerStyle('city')}>
                       <div className="absolute right-3.5 sm:right-4 top-1/2 -translate-y-1/2 text-[var(--primary)]/40 pointer-events-none">
                         <MapPin size={18} />
